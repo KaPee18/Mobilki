@@ -1,0 +1,332 @@
+{
+  "resultSet": {
+    "count": 5
+  },
+  "matches": [
+    {
+      "id": 910001,
+      "competition": {
+        "id": 900101,
+        "name": "Liga Demonstracyjna",
+        "code": "DEMO",
+        "type": "LEAGUE",
+        "area": {
+          "name": "Demo"
+        },
+        "currentSeason": {
+          "startDate": "2026-07-01",
+          "endDate": "2027-06-30",
+          "stages": [
+            "REGULAR_SEASON"
+          ]
+        }
+      },
+      "season": {
+        "startDate": "2026-07-01",
+        "endDate": "2027-06-30",
+        "stages": [
+          "REGULAR_SEASON"
+        ]
+      },
+      "utcDate": "2026-10-24T16:00:00Z",
+      "status": "FINISHED",
+      "stage": "REGULAR_SEASON",
+      "matchday": 1,
+      "homeTeam": {
+        "id": 900001,
+        "name": "FC Przykład",
+        "crest": null,
+        "area": {
+          "name": "Demo"
+        }
+      },
+      "awayTeam": {
+        "id": 900002,
+        "name": "Klub Testowy",
+        "crest": null,
+        "area": {
+          "name": "Demo"
+        }
+      },
+      "score": {
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": 2,
+          "away": 1
+        },
+        "regularTime": {
+          "home": 2,
+          "away": 1
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 910003,
+      "competition": {
+        "id": 900101,
+        "name": "Liga Demonstracyjna",
+        "code": "DEMO",
+        "type": "LEAGUE",
+        "area": {
+          "name": "Demo"
+        },
+        "currentSeason": {
+          "startDate": "2026-07-01",
+          "endDate": "2027-06-30",
+          "stages": [
+            "REGULAR_SEASON"
+          ]
+        }
+      },
+      "season": {
+        "startDate": "2026-07-01",
+        "endDate": "2027-06-30",
+        "stages": [
+          "REGULAR_SEASON"
+        ]
+      },
+      "utcDate": "2026-11-02T17:00:00Z",
+      "status": "TIMED",
+      "stage": "REGULAR_SEASON",
+      "matchday": 3,
+      "homeTeam": {
+        "id": 900002,
+        "name": "Klub Testowy",
+        "crest": null,
+        "area": {
+          "name": "Demo"
+        }
+      },
+      "awayTeam": {
+        "id": 900001,
+        "name": "FC Przykład",
+        "crest": null,
+        "area": {
+          "name": "Demo"
+        }
+      },
+      "score": {
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 910005,
+      "competition": {
+        "id": 900101,
+        "name": "Liga Demonstracyjna",
+        "code": "DEMO",
+        "type": "LEAGUE",
+        "area": {
+          "name": "Demo"
+        },
+        "currentSeason": {
+          "startDate": "2026-07-01",
+          "endDate": "2027-06-30",
+          "stages": [
+            "REGULAR_SEASON"
+          ]
+        }
+      },
+      "season": {
+        "startDate": "2026-07-01",
+        "endDate": "2027-06-30",
+        "stages": [
+          "REGULAR_SEASON"
+        ]
+      },
+      "utcDate": null,
+      "status": "POSTPONED",
+      "stage": "REGULAR_SEASON",
+      "matchday": 5,
+      "homeTeam": {
+        "id": 900001,
+        "name": "FC Przykład",
+        "crest": null,
+        "area": {
+          "name": "Demo"
+        }
+      },
+      "awayTeam": {
+        "id": 900003,
+        "name": "KS Demonstracja",
+        "crest": null,
+        "area": {
+          "name": "Demo"
+        }
+      },
+      "score": {
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 910007,
+      "competition": {
+        "id": 900101,
+        "name": "Liga Demonstracyjna",
+        "code": "DEMO",
+        "type": "LEAGUE",
+        "area": {
+          "name": "Demo"
+        },
+        "currentSeason": {
+          "startDate": "2026-07-01",
+          "endDate": "2027-06-30",
+          "stages": [
+            "REGULAR_SEASON"
+          ]
+        }
+      },
+      "season": {
+        "startDate": "2026-07-01",
+        "endDate": "2027-06-30",
+        "stages": [
+          "REGULAR_SEASON"
+        ]
+      },
+      "utcDate": null,
+      "status": "CANCELLED",
+      "stage": "REGULAR_SEASON",
+      "matchday": 7,
+      "homeTeam": {
+        "id": 900001,
+        "name": "FC Przykład",
+        "crest": null,
+        "area": {
+          "name": "Demo"
+        }
+      },
+      "awayTeam": {
+        "id": 900002,
+        "name": "Klub Testowy",
+        "crest": null,
+        "area": {
+          "name": "Demo"
+        }
+      },
+      "score": {
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 910008,
+      "competition": {
+        "id": 900101,
+        "name": "Liga Demonstracyjna",
+        "code": "DEMO",
+        "type": "LEAGUE",
+        "area": {
+          "name": "Demo"
+        },
+        "currentSeason": {
+          "startDate": "2026-07-01",
+          "endDate": "2027-06-30",
+          "stages": [
+            "REGULAR_SEASON"
+          ]
+        }
+      },
+      "season": {
+        "startDate": "2026-07-01",
+        "endDate": "2027-06-30",
+        "stages": [
+          "REGULAR_SEASON"
+        ]
+      },
+      "utcDate": null,
+      "status": "NEW_STATUS",
+      "stage": "REGULAR_SEASON",
+      "matchday": 8,
+      "homeTeam": {
+        "id": 900001,
+        "name": "FC Przykład",
+        "crest": null,
+        "area": {
+          "name": "Demo"
+        }
+      },
+      "awayTeam": {
+        "id": 900002,
+        "name": "Klub Testowy",
+        "crest": null,
+        "area": {
+          "name": "Demo"
+        }
+      },
+      "score": {
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        }
+      }
+    }
+  ]
+}

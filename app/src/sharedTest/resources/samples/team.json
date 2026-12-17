@@ -1,0 +1,42 @@
+{
+  "id": 900001,
+  "name": "FC Przykład",
+  "crest": null,
+  "area": {
+    "name": "Demo"
+  },
+  "runningCompetitions": [
+    {
+      "id": 900101,
+      "name": "Liga Demonstracyjna",
+      "code": "DEMO",
+      "type": "LEAGUE",
+      "area": {
+        "name": "Demo"
+      },
+      "currentSeason": {
+        "startDate": "2026-07-01",
+        "endDate": "2027-06-30",
+        "stages": [
+          "REGULAR_SEASON"
+        ]
+      }
+    },
+    {
+      "id": 900102,
+      "name": "Puchar Demonstracyjny",
+      "code": "CUP",
+      "type": "CUP",
+      "area": {
+        "name": "Demo"
+      },
+      "currentSeason": {
+        "startDate": "2026-07-01",
+        "endDate": "2027-06-30",
+        "stages": [
+          "REGULAR_SEASON"
+        ]
+      }
+    }
+  ]
+}

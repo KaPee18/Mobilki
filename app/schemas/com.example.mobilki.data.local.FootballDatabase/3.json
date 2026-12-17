@@ -1,0 +1,675 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 3,
+    "identityHash": "8b93d1ed31d4076b4e45f5e448bdba18",
+    "entities": [
+      {
+        "tableName": "teams",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `name` TEXT NOT NULL, `country` TEXT, `logo` TEXT, PRIMARY KEY(`id`))",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "name",
+            "columnName": "name",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "country",
+            "columnName": "country",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "logo",
+            "columnName": "logo",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        }
+      },
+      {
+        "tableName": "competition_seasons",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`competitionId` TEXT NOT NULL, `year` INTEGER NOT NULL, `name` TEXT NOT NULL, `country` TEXT, `type` TEXT NOT NULL, `start` TEXT, `end` TEXT, `current` INTEGER NOT NULL, `hasStandings` INTEGER NOT NULL, PRIMARY KEY(`competitionId`, `year`))",
+        "fields": [
+          {
+            "fieldPath": "competitionId",
+            "columnName": "competitionId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "year",
+            "columnName": "year",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "name",
+            "columnName": "name",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "country",
+            "columnName": "country",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "type",
+            "columnName": "type",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "start",
+            "columnName": "start",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "end",
+            "columnName": "end",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "current",
+            "columnName": "current",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "hasStandings",
+            "columnName": "hasStandings",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "competitionId",
+            "year"
+          ]
+        }
+      },
+      {
+        "tableName": "matches",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `competitionId` TEXT NOT NULL, `competitionName` TEXT NOT NULL, `season` INTEGER NOT NULL, `round` TEXT, `homeId` TEXT NOT NULL, `awayId` TEXT NOT NULL, `kickoffEpochSecond` INTEGER, `status` TEXT NOT NULL, `providerStatus` TEXT NOT NULL, `homeGoals` INTEGER, `awayGoals` INTEGER, `regularHome` INTEGER, `regularAway` INTEGER, `extraHome` INTEGER, `extraAway` INTEGER, `penaltiesHome` INTEGER, `penaltiesAway` INTEGER, `scheduledDate` TEXT, PRIMARY KEY(`id`))",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "competitionId",
+            "columnName": "competitionId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "competitionName",
+            "columnName": "competitionName",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "season",
+            "columnName": "season",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "round",
+            "columnName": "round",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "homeId",
+            "columnName": "homeId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "awayId",
+            "columnName": "awayId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "kickoffEpochSecond",
+            "columnName": "kickoffEpochSecond",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "status",
+            "columnName": "status",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "providerStatus",
+            "columnName": "providerStatus",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "homeGoals",
+            "columnName": "homeGoals",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "awayGoals",
+            "columnName": "awayGoals",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "regularHome",
+            "columnName": "regularHome",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "regularAway",
+            "columnName": "regularAway",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "extraHome",
+            "columnName": "extraHome",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "extraAway",
+            "columnName": "extraAway",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "penaltiesHome",
+            "columnName": "penaltiesHome",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "penaltiesAway",
+            "columnName": "penaltiesAway",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "scheduledDate",
+            "columnName": "scheduledDate",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        }
+      },
+      {
+        "tableName": "standings",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`competitionId` TEXT NOT NULL, `season` INTEGER NOT NULL, `groupName` TEXT NOT NULL, `teamId` TEXT NOT NULL, `rank` INTEGER NOT NULL, `played` INTEGER NOT NULL, `won` INTEGER NOT NULL, `drawn` INTEGER NOT NULL, `lost` INTEGER NOT NULL, `goalsFor` INTEGER, `goalsAgainst` INTEGER, `goalDifference` INTEGER NOT NULL, `points` INTEGER NOT NULL, PRIMARY KEY(`competitionId`, `season`, `groupName`, `teamId`))",
+        "fields": [
+          {
+            "fieldPath": "competitionId",
+            "columnName": "competitionId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "season",
+            "columnName": "season",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "groupName",
+            "columnName": "groupName",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "teamId",
+            "columnName": "teamId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "rank",
+            "columnName": "rank",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "played",
+            "columnName": "played",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "won",
+            "columnName": "won",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "drawn",
+            "columnName": "drawn",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "lost",
+            "columnName": "lost",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "goalsFor",
+            "columnName": "goalsFor",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "goalsAgainst",
+            "columnName": "goalsAgainst",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "goalDifference",
+            "columnName": "goalDifference",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "points",
+            "columnName": "points",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "competitionId",
+            "season",
+            "groupName",
+            "teamId"
+          ]
+        }
+      },
+      {
+        "tableName": "sync_state",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER NOT NULL, `scope` TEXT NOT NULL, `syncedAtEpochMillis` INTEGER NOT NULL, `selectedTeamId` TEXT, PRIMARY KEY(`id`))",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "scope",
+            "columnName": "scope",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "syncedAtEpochMillis",
+            "columnName": "syncedAtEpochMillis",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "selectedTeamId",
+            "columnName": "selectedTeamId",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        }
+      },
+      {
+        "tableName": "favorite_teams",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `name` TEXT NOT NULL, `country` TEXT, `logo` TEXT, PRIMARY KEY(`id`))",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "name",
+            "columnName": "name",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "country",
+            "columnName": "country",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "logo",
+            "columnName": "logo",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        }
+      },
+      {
+        "tableName": "search_competitions",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `name` TEXT NOT NULL, `country` TEXT, PRIMARY KEY(`id`))",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "name",
+            "columnName": "name",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "country",
+            "columnName": "country",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        }
+      },
+      {
+        "tableName": "search_teams",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`competitionId` TEXT NOT NULL, `id` TEXT NOT NULL, `name` TEXT NOT NULL, `country` TEXT, `logo` TEXT, PRIMARY KEY(`competitionId`, `id`))",
+        "fields": [
+          {
+            "fieldPath": "competitionId",
+            "columnName": "competitionId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "name",
+            "columnName": "name",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "country",
+            "columnName": "country",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "logo",
+            "columnName": "logo",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "competitionId",
+            "id"
+          ]
+        }
+      },
+      {
+        "tableName": "favorite_competitions",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` TEXT NOT NULL, `name` TEXT NOT NULL, `country` TEXT, PRIMARY KEY(`id`))",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "name",
+            "columnName": "name",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "country",
+            "columnName": "country",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "id"
+          ]
+        }
+      },
+      {
+        "tableName": "daily_matches",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`cacheKey` TEXT NOT NULL, `fixture_id` TEXT NOT NULL, `fixture_competitionId` TEXT NOT NULL, `fixture_competitionName` TEXT NOT NULL, `fixture_season` INTEGER NOT NULL, `fixture_round` TEXT, `fixture_homeId` TEXT NOT NULL, `fixture_awayId` TEXT NOT NULL, `fixture_kickoffEpochSecond` INTEGER, `fixture_status` TEXT NOT NULL, `fixture_providerStatus` TEXT NOT NULL, `fixture_homeGoals` INTEGER, `fixture_awayGoals` INTEGER, `fixture_regularHome` INTEGER, `fixture_regularAway` INTEGER, `fixture_extraHome` INTEGER, `fixture_extraAway` INTEGER, `fixture_penaltiesHome` INTEGER, `fixture_penaltiesAway` INTEGER, `fixture_scheduledDate` TEXT, `home_id` TEXT NOT NULL, `home_name` TEXT NOT NULL, `home_country` TEXT, `home_logo` TEXT, `away_id` TEXT NOT NULL, `away_name` TEXT NOT NULL, `away_country` TEXT, `away_logo` TEXT, PRIMARY KEY(`cacheKey`, `fixture_id`))",
+        "fields": [
+          {
+            "fieldPath": "cacheKey",
+            "columnName": "cacheKey",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "fixture.id",
+            "columnName": "fixture_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "fixture.competitionId",
+            "columnName": "fixture_competitionId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "fixture.competitionName",
+            "columnName": "fixture_competitionName",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "fixture.season",
+            "columnName": "fixture_season",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "fixture.round",
+            "columnName": "fixture_round",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "fixture.homeId",
+            "columnName": "fixture_homeId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "fixture.awayId",
+            "columnName": "fixture_awayId",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "fixture.kickoffEpochSecond",
+            "columnName": "fixture_kickoffEpochSecond",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "fixture.status",
+            "columnName": "fixture_status",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "fixture.providerStatus",
+            "columnName": "fixture_providerStatus",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "fixture.homeGoals",
+            "columnName": "fixture_homeGoals",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "fixture.awayGoals",
+            "columnName": "fixture_awayGoals",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "fixture.regularHome",
+            "columnName": "fixture_regularHome",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "fixture.regularAway",
+            "columnName": "fixture_regularAway",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "fixture.extraHome",
+            "columnName": "fixture_extraHome",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "fixture.extraAway",
+            "columnName": "fixture_extraAway",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "fixture.penaltiesHome",
+            "columnName": "fixture_penaltiesHome",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "fixture.penaltiesAway",
+            "columnName": "fixture_penaltiesAway",
+            "affinity": "INTEGER"
+          },
+          {
+            "fieldPath": "fixture.scheduledDate",
+            "columnName": "fixture_scheduledDate",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "home.id",
+            "columnName": "home_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "home.name",
+            "columnName": "home_name",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "home.country",
+            "columnName": "home_country",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "home.logo",
+            "columnName": "home_logo",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "away.id",
+            "columnName": "away_id",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "away.name",
+            "columnName": "away_name",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "away.country",
+            "columnName": "away_country",
+            "affinity": "TEXT"
+          },
+          {
+            "fieldPath": "away.logo",
+            "columnName": "away_logo",
+            "affinity": "TEXT"
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "cacheKey",
+            "fixture_id"
+          ]
+        }
+      },
+      {
+        "tableName": "day_sync",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`cacheKey` TEXT NOT NULL, `fetchedAtEpochMillis` INTEGER NOT NULL, PRIMARY KEY(`cacheKey`))",
+        "fields": [
+          {
+            "fieldPath": "cacheKey",
+            "columnName": "cacheKey",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "fetchedAtEpochMillis",
+            "columnName": "fetchedAtEpochMillis",
+            "affinity": "INTEGER",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": false,
+          "columnNames": [
+            "cacheKey"
+          ]
+        }
+      }
+    ],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '8b93d1ed31d4076b4e45f5e448bdba18')"
+    ]
+  }
+}

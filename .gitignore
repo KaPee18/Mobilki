@@ -13,3 +13,10 @@
 .externalNativeBuild
 .cxx
 local.properties
+/.local/
+
+# Firebase project-specific Android configuration
+/app/google-services.json
+/firebase-debug.log
+/firestore-debug.log
+/ui-debug.log

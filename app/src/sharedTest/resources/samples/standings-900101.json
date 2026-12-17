@@ -1,0 +1,91 @@
+{
+  "competition": {
+    "id": 900101,
+    "name": "Liga Demonstracyjna",
+    "code": "DEMO",
+    "type": "LEAGUE",
+    "area": {
+      "name": "Demo"
+    },
+    "currentSeason": {
+      "startDate": "2026-07-01",
+      "endDate": "2027-06-30",
+      "stages": [
+        "REGULAR_SEASON"
+      ]
+    }
+  },
+  "season": {
+    "startDate": "2026-07-01",
+    "endDate": "2027-06-30",
+    "stages": [
+      "REGULAR_SEASON"
+    ]
+  },
+  "standings": [
+    {
+      "stage": "REGULAR_SEASON",
+      "type": "TOTAL",
+      "group": null,
+      "table": [
+        {
+          "position": 1,
+          "team": {
+            "id": 900001,
+            "name": "FC Przykład",
+            "crest": null,
+            "area": {
+              "name": "Demo"
+            }
+          },
+          "playedGames": 10,
+          "won": 6,
+          "draw": 2,
+          "lost": 2,
+          "points": 20,
+          "goalsFor": 20,
+          "goalsAgainst": 10,
+          "goalDifference": 10
+        },
+        {
+          "position": 2,
+          "team": {
+            "id": 900002,
+            "name": "Klub Testowy",
+            "crest": null,
+            "area": {
+              "name": "Demo"
+            }
+          },
+          "playedGames": 10,
+          "won": 5,
+          "draw": 2,
+          "lost": 3,
+          "points": 17,
+          "goalsFor": 18,
+          "goalsAgainst": 10,
+          "goalDifference": 8
+        },
+        {
+          "position": 3,
+          "team": {
+            "id": 900003,
+            "name": "KS Demonstracja",
+            "crest": null,
+            "area": {
+              "name": "Demo"
+            }
+          },
+          "playedGames": 10,
+          "won": 4,
+          "draw": 2,
+          "lost": 4,
+          "points": 14,
+          "goalsFor": 16,
+          "goalsAgainst": 10,
+          "goalDifference": 6
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+    rules_version = '2';
+    service cloud.firestore {
+      match /databases/{database}/documents {
+        function owner(uid) {
+          return request.auth != null
+            && request.auth.uid == uid
+            && request.auth.token.email_verified == true;
+        }
+        function validId(id) {
+          return id.matches('football-data:[1-9][0-9]*');
+        }
+        function validName(data) {
+          return data.name is string && data.name.size() > 0 && data.name.size() <= 300;
+        }
+        function optionalText(data, key, maxLength) {
+          return !(key in data) || data[key] == null || (data[key] is string && data[key].size() <= maxLength);
+        }
+        match /users/{uid}/favoriteTeams/{teamId} {
+          allow read, delete: if owner(uid);
+          allow create, update: if owner(uid) && validId(teamId)
+            && request.resource.data.keys().hasOnly(['name', 'country', 'logo'])
+            && validName(request.resource.data)
+            && optionalText(request.resource.data, 'country', 200)
+            && optionalText(request.resource.data, 'logo', 2048);
+        }
+        match /users/{uid}/favoriteCompetitions/{competitionId} {
+          allow read, delete: if owner(uid);
+          allow create, update: if owner(uid) && validId(competitionId)
+            && request.resource.data.keys().hasOnly(['name', 'country'])
+            && validName(request.resource.data)
+            && optionalText(request.resource.data, 'country', 200);
+        }
+        // All other paths are denied by default. Never use public test-mode rules.
+      }
+    }

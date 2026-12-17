@@ -1,0 +1,202 @@
+{
+  "resultSet": {
+    "count": 3
+  },
+  "matches": [
+    {
+      "id": 910002,
+      "competition": {
+        "id": 900102,
+        "name": "Puchar Demonstracyjny",
+        "code": "CUP",
+        "type": "CUP",
+        "area": {
+          "name": "Demo"
+        },
+        "currentSeason": {
+          "startDate": "2026-07-01",
+          "endDate": "2027-06-30",
+          "stages": [
+            "REGULAR_SEASON"
+          ]
+        }
+      },
+      "season": {
+        "startDate": "2026-07-01",
+        "endDate": "2027-06-30",
+        "stages": [
+          "REGULAR_SEASON"
+        ]
+      },
+      "utcDate": "2026-10-27T19:00:00Z",
+      "status": "FINISHED",
+      "stage": "LAST_16",
+      "matchday": 2,
+      "homeTeam": {
+        "id": 900003,
+        "name": "KS Demonstracja",
+        "crest": null,
+        "area": {
+          "name": "Demo"
+        }
+      },
+      "awayTeam": {
+        "id": 900001,
+        "name": "FC Przykład",
+        "crest": null,
+        "area": {
+          "name": "Demo"
+        }
+      },
+      "score": {
+        "duration": "PENALTY_SHOOTOUT",
+        "fullTime": {
+          "home": 1,
+          "away": 1
+        },
+        "regularTime": {
+          "home": 1,
+          "away": 1
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": 3,
+          "away": 4
+        }
+      }
+    },
+    {
+      "id": 910004,
+      "competition": {
+        "id": 900102,
+        "name": "Puchar Demonstracyjny",
+        "code": "CUP",
+        "type": "CUP",
+        "area": {
+          "name": "Demo"
+        },
+        "currentSeason": {
+          "startDate": "2026-07-01",
+          "endDate": "2027-06-30",
+          "stages": [
+            "REGULAR_SEASON"
+          ]
+        }
+      },
+      "season": {
+        "startDate": "2026-07-01",
+        "endDate": "2027-06-30",
+        "stages": [
+          "REGULAR_SEASON"
+        ]
+      },
+      "utcDate": "2026-11-08T00:00:00Z",
+      "status": "SCHEDULED",
+      "stage": "LAST_16",
+      "matchday": 4,
+      "homeTeam": {
+        "id": 900001,
+        "name": "FC Przykład",
+        "crest": null,
+        "area": {
+          "name": "Demo"
+        }
+      },
+      "awayTeam": {
+        "id": 900003,
+        "name": "KS Demonstracja",
+        "crest": null,
+        "area": {
+          "name": "Demo"
+        }
+      },
+      "score": {
+        "duration": "REGULAR",
+        "fullTime": {
+          "home": null,
+          "away": null
+        },
+        "regularTime": {
+          "home": null,
+          "away": null
+        },
+        "extraTime": {
+          "home": null,
+          "away": null
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        }
+      }
+    },
+    {
+      "id": 910006,
+      "competition": {
+        "id": 900102,
+        "name": "Puchar Demonstracyjny",
+        "code": "CUP",
+        "type": "CUP",
+        "area": {
+          "name": "Demo"
+        },
+        "currentSeason": {
+          "startDate": "2026-07-01",
+          "endDate": "2027-06-30",
+          "stages": [
+            "REGULAR_SEASON"
+          ]
+        }
+      },
+      "season": {
+        "startDate": "2026-07-01",
+        "endDate": "2027-06-30",
+        "stages": [
+          "REGULAR_SEASON"
+        ]
+      },
+      "utcDate": "2026-10-15T18:00:00Z",
+      "status": "FINISHED",
+      "stage": "LAST_16",
+      "matchday": 6,
+      "homeTeam": {
+        "id": 900001,
+        "name": "FC Przykład",
+        "crest": null,
+        "area": {
+          "name": "Demo"
+        }
+      },
+      "awayTeam": {
+        "id": 900002,
+        "name": "Klub Testowy",
+        "crest": null,
+        "area": {
+          "name": "Demo"
+        }
+      },
+      "score": {
+        "duration": "EXTRA_TIME",
+        "fullTime": {
+          "home": 3,
+          "away": 2
+        },
+        "regularTime": {
+          "home": 1,
+          "away": 1
+        },
+        "extraTime": {
+          "home": 3,
+          "away": 2
+        },
+        "penalties": {
+          "home": null,
+          "away": null
+        }
+      }
+    }
+  ]
+}
